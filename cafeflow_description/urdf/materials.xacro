@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <material name="cafeflow_dark_grey">
+    <color rgba="0.18 0.20 0.22 1.0"/>
+  </material>
+  <material name="cafeflow_white">
+    <color rgba="0.94 0.95 0.96 1.0"/>
+  </material>
+  <material name="cafeflow_amber">
+    <color rgba="0.95 0.62 0.12 1.0"/>
+  </material>
+  <material name="cafeflow_teal">
+    <color rgba="0.10 0.68 0.65 1.0"/>
+  </material>
+  <material name="cafeflow_rubber">
+    <color rgba="0.08 0.08 0.09 1.0"/>
+  </material>
+  <material name="cafeflow_metal">
+    <color rgba="0.65 0.68 0.72 1.0"/>
+  </material>
+</robot>

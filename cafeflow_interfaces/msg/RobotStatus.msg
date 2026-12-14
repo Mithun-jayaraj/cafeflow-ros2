@@ -1,0 +1,11 @@
+string robot_state
+string active_destination
+string active_order_id
+string[] active_batch_ids
+string[] tray_order_ids
+int32 pending_count
+int32 delivered_count
+int32 skipped_count
+int32 cancelled_count
+int32 failed_count
+string timestamp

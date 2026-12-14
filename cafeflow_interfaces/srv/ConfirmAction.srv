@@ -1,0 +1,6 @@
+string location
+string order_id
+bool confirmed
+---
+bool accepted
+string message

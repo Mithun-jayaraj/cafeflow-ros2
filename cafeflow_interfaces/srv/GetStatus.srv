@@ -1,0 +1,5 @@
+---
+bool success
+string summary
+cafeflow_interfaces/RobotStatus status
+cafeflow_interfaces/OrderItem[] orders

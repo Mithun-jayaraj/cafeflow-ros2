@@ -1,0 +1,31 @@
+locations:
+  home:
+    x: -1.0
+    y: -3.5
+    z: 0.02
+    yaw: 1.5708
+    description: "Home charging dock"
+  kitchen:
+    x: -3.7
+    y: 0.0
+    z: 0.02
+    yaw: 0.0
+    description: "Kitchen pickup counter"
+  table_1:
+    x: 0.8
+    y: 1.55
+    z: 0.02
+    yaw: 1.5708
+    description: "Customer Table 1"
+  table_2:
+    x: 2.75
+    y: 2.5
+    z: 0.02
+    yaw: 0.0
+    description: "Customer Table 2"
+  table_3:
+    x: 2.25
+    y: -2.5
+    z: 0.02
+    yaw: 0.0
+    description: "Customer Table 3"

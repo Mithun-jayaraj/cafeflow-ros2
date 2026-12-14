@@ -1,0 +1,7 @@
+string order_id
+string table_id
+bool cancel_all
+---
+bool accepted
+string message
+string[] cancelled_order_ids
